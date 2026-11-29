@@ -1,26 +1,20 @@
 {
   "sites": [
-    { "key": "taopian", "name": "淘片资源", "type": 0, "api": "https://taopianapi.com/cjapi/mc/vod/json.html", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "baidu", "name": "百度资源", "type": 0, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "liangzi", "name": "量子资源", "type": 0, "api": "https://lzizy1.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "huohu", "name": "火狐资源", "type": 0, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "hongniu", "name": "红牛资源", "type": 0, "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "feifan", "name": "非凡资源", "type": 0, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "shandian", "name": "闪电资源", "type": 0, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 0, "quickSearch": 0, "filter": 1 },
-    { "key": "tianya", "name": "天涯资源", "type": 0, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 0, "quickSearch": 0, "filter": 1 }
+    { "key": "feifan", "name": "非凡资源", "type": 1, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "shandian", "name": "闪电资源", "type": 1, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "tianya", "name": "天涯资源", "type": 1, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "baidu", "name": "百度资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "liangzi", "name": "量子资源", "type": 1, "api": "https://lzizy1.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "taopian", "name": "淘片资源", "type": 1, "api": "https://taopianapi.com/cjapi/mc/vod/json.html", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "huohu", "name": "火狐资源", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "hongniu", "name": "红牛资源", "type": 1, "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 }
   ],
   "lives": [
-    {
-      "group": "精选",
-      "name": "精选·147台",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/Jb1682026/oktv-live/main/live.m3u",
-      "playerType": 1
-    }
+    { "group": "精选", "name": "精选·147台", "type": 0, "url": "https://raw.githubusercontent.com/Jb1682026/oktv-live/main/live.m3u", "playerType": 1 }
   ],
   "parses": [],
   "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
   "wallpaper": "",
   "spider": "",
-  "warning": "点播：8 个实测免插件采集站（淘片/百度/量子/火狐/红牛/非凡可搜索，闪电/天涯仅浏览）；直播：精选 147 台"
+  "warning": "点播：8 个实测免插件采集站（type=1 JSON 接口）；直播：精选 147 台"
 }
