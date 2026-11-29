@@ -1,0 +1,15 @@
+{
+  "sites": [
+    { "key": "f0", "name": "非凡T0", "type": 0, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "f1", "name": "非凡T1", "type": 1, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "s0", "name": "闪电T0", "type": 0, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "s1", "name": "闪电T1", "type": 1, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 }
+  ],
+  "lives": [
+    { "group": "精选", "name": "精选·147台", "type": 0, "url": "https://raw.githubusercontent.com/Jb1682026/oktv-live/main/live.m3u", "playerType": 1 }
+  ],
+  "parses": [],
+  "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
+  "wallpaper": "",
+  "spider": ""
+}
