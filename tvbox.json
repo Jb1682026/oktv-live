@@ -1,14 +1,13 @@
 {
   "sites": [
-    { "key": "shandian", "name": "闪电资源", "type": 0, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "tianya", "name": "天涯资源", "type": 0, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "taopian", "name": "淘片资源", "type": 0, "api": "https://taopianapi.com/cjapi/mc/vod/json.html", "searchable": 1, "quickSearch": 1, "filter": 1 },
     { "key": "baidu", "name": "百度资源", "type": 0, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 },
+    { "key": "liangzi", "name": "量子资源", "type": 0, "api": "https://lzizy1.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
     { "key": "huohu", "name": "火狐资源", "type": 0, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
     { "key": "hongniu", "name": "红牛资源", "type": 0, "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "liangzi", "name": "量子资源", "type": 0, "api": "https://lzizy1.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "taopian", "name": "淘片资源", "type": 0, "api": "https://taopianapi.com/cjapi/mc/vod/json.html", "searchable": 1, "quickSearch": 1, "filter": 1 },
     { "key": "feifan", "name": "非凡资源", "type": 0, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 },
-    { "key": "jianan", "name": "建安资源", "type": 0, "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1 }
+    { "key": "shandian", "name": "闪电资源", "type": 0, "api": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 0, "quickSearch": 0, "filter": 1 },
+    { "key": "tianya", "name": "天涯资源", "type": 0, "api": "http://tyyszy.com/api.php/provide/vod", "searchable": 0, "quickSearch": 0, "filter": 1 }
   ],
   "lives": [
     {
@@ -23,5 +22,5 @@
   "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
   "wallpaper": "",
   "spider": "",
-  "warning": "点播：9 个实测可用采集站；直播：精选 147 台（央视18/卫视34/地方95）"
+  "warning": "点播：8 个实测免插件采集站（淘片/百度/量子/火狐/红牛/非凡可搜索，闪电/天涯仅浏览）；直播：精选 147 台"
 }
