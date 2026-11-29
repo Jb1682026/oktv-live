@@ -10,11 +10,11 @@
     { "key": "hongniu", "name": "红牛资源", "type": 1, "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filter": 1 }
   ],
   "lives": [
-    { "group": "精选", "name": "精选·147台", "type": 0, "url": "https://raw.githubusercontent.com/Jb1682026/oktv-live/main/live.m3u", "playerType": 1 }
+    { "group": "精选", "name": "精选·147台", "type": 0, "url": "https://cdn.jsdelivr.net/gh/Jb1682026/oktv-live@main/live.m3u", "playerType": 1 }
   ],
   "parses": [],
   "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
   "wallpaper": "",
   "spider": "",
-  "warning": "点播：8 个实测免插件采集站（type=1 JSON 接口）；直播：精选 147 台"
+  "warning": "点播：8 个实测免插件采集站（type=1 JSON 接口）；直播：精选 147 台（jsDelivr 镜像）"
 }
